@@ -1,0 +1,10 @@
+name: ara3898
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Emergency Events Diary — local diary of barriers and wins in accessible emergency with a timeline (ARA 3898, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3898:
+    main: src/main.cr
